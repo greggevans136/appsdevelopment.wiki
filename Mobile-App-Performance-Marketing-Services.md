@@ -24,7 +24,7 @@ Kurve’s mobile app performance marketing services span multiple dimensions:
 
 **Creative Strategy**: Eye-catching visuals and compelling messages crafted to resonate with the target audience.
 
-Retention Optimization: Beyond downloads, Kurve focuses on user lifecycle strategies to boost retention, reduce churn, and increase in-app conversions.
+**Retention Optimization**: Beyond downloads, Kurve focuses on user lifecycle strategies to boost retention, reduce churn, and increase in-app conversions.
 By working with experienced professionals who understand the mobile ecosystem, app developers can avoid common pitfalls and accelerate growth from the outset.
 
 ## Benefits of Performance Marketing for App Developers
