@@ -19,7 +19,9 @@ What sets Kurve apart is its hybrid model that combines performance marketing wi
 Kurve’s mobile app performance marketing services span multiple dimensions:
 
 **User Acquisition Campaigns**: Kurve leverages channels like Google UAC, Facebook Ads, TikTok, and programmatic platforms to drive high-quality installs.
+
 **Data Analytics and Reporting**: Real-time metrics help refine targeting and optimize ad creatives for better performance.
+
 **Creative Strategy**: Eye-catching visuals and compelling messages crafted to resonate with the target audience.
 
 Retention Optimization: Beyond downloads, Kurve focuses on user lifecycle strategies to boost retention, reduce churn, and increase in-app conversions.
